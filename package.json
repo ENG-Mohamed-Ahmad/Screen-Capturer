@@ -1,0 +1,29 @@
+{
+  "name": "screen-capturer",
+  "version": "1.0.0",
+  "main": "main.js",
+  "scripts": {
+    "start": "nodemon --ext js,css,html --exec electron .",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "electron-builder"
+  },
+  "build": {
+    "icon": "assets/icon.png",
+    "appId": "com.mohamed-ahmad.screencapturer",
+    "productName": "Screen Capturer",
+    "files": [
+      "**/*"
+    ],
+    "directories": {
+      "output": "dist"
+    }
+  },
+  "author": "Mohamed Ahmad",
+  "license": "ISC",
+  "description": "A lightweight and user-friendly screen capture desktop application built with Electron, supporting high-quality screenshots, clipboard copy, customizable save locations, and a floating always-on-top interface.",
+  "devDependencies": {
+    "electron": "^41.0.3",
+    "electron-builder": "^26.8.1",
+    "nodemon": "^3.1.14"
+  }
+}

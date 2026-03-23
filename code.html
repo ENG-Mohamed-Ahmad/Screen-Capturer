@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Falafel Modern | The Alchemist's Kitchen</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&amp;family=Be+Vietnam+Pro:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<!-- Icons -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-error": "#ffffff",
+              "surface-container-highest": "#e2e2e2",
+              "surface-bright": "#f9f9f9",
+              "tertiary-fixed-dim": "#ffb1c7",
+              "secondary-fixed-dim": "#f8bd2a",
+              "outline": "#707a6c",
+              "surface-variant": "#e2e2e2",
+              "background": "#f9f9f9",
+              "on-secondary-container": "#6f5100",
+              "on-surface-variant": "#40493d",
+              "surface-container-low": "#f3f3f3",
+              "on-background": "#1a1c1c",
+              "surface-container-high": "#e8e8e8",
+              "error": "#ba1a1a",
+              "primary-container": "#2e7d32",
+              "on-primary-fixed": "#002204",
+              "tertiary-container": "#b14b6f",
+              "on-primary-container": "#cbffc2",
+              "on-secondary": "#ffffff",
+              "on-tertiary-fixed": "#3f001c",
+              "on-tertiary": "#ffffff",
+              "tertiary": "#923357",
+              "primary-fixed": "#a3f69c",
+              "outline-variant": "#bfcaba",
+              "on-error-container": "#93000a",
+              "inverse-primary": "#88d982",
+              "on-primary-fixed-variant": "#005312",
+              "surface-container-lowest": "#ffffff",
+              "on-secondary-fixed-variant": "#5c4300",
+              "surface-tint": "#1b6d24",
+              "surface": "#f9f9f9",
+              "on-secondary-fixed": "#261a00",
+              "error-container": "#ffdad6",
+              "secondary-fixed": "#ffdfa0",
+              "tertiary-fixed": "#ffd9e2",
+              "surface-container": "#eeeeee",
+              "primary-fixed-dim": "#88d982",
+              "secondary": "#795900",
+              "on-surface": "#1a1c1c",
+              "surface-dim": "#dadada",
+              "inverse-surface": "#2f3131",
+              "inverse-on-surface": "#f1f1f1",
+              "primary": "#0d631b",
+              "secondary-container": "#fec330",
+              "on-tertiary-fixed-variant": "#7f2448",
+              "on-primary": "#ffffff",
+              "on-tertiary-container": "#ffedf0"
+            },
+            fontFamily: {
+              "headline": ["Plus Jakarta Sans"],
+              "body": ["Be Vietnam Pro"],
+              "label": ["Plus Jakarta Sans"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "1.5rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .bg-mesh {
+            background-color: #f9f9f9;
+            background-image: radial-gradient(at 0% 0%, rgba(13, 99, 27, 0.05) 0px, transparent 50%),
+                              radial-gradient(at 100% 100%, rgba(121, 89, 0, 0.05) 0px, transparent 50%);
+        }
+        .hero-gradient {
+            background: linear-gradient(135deg, #0d631b 0%, #2e7d32 100%);
+        }
+    </style>
+</head>
+<body class="bg-mesh font-body text-on-background selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<nav class="sticky top-0 z-50 w-full bg-white/80 dark:bg-stone-900/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="flex justify-between items-center h-20 px-8 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-black text-green-900 dark:text-green-50 tracking-tighter font-headline">
+                Falafel Modern
+            </div>
+<div class="hidden md:flex items-center space-x-8 font-['Plus_Jakarta_Sans'] font-bold tracking-tight">
+<a class="text-green-700 dark:text-green-400 border-b-2 border-green-700 dark:border-green-400 pb-1" href="#">Shop</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-green-800 dark:hover:text-green-200 transition-colors" href="#">Recipes</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-green-800 dark:hover:text-green-200 transition-colors" href="#">Reviews</a>
+<a class="text-stone-600 dark:text-stone-400 hover:text-green-800 dark:hover:text-green-200 transition-colors" href="#">Track Order</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="p-2 hover:bg-stone-100/50 dark:hover:bg-stone-800/50 rounded-full transition-all active:scale-95 duration-150">
+<span class="material-symbols-outlined text-green-800 dark:text-green-400" data-icon="shopping_cart">shopping_cart</span>
+</button>
+<button class="p-2 hover:bg-stone-100/50 dark:hover:bg-stone-800/50 rounded-full transition-all active:scale-95 duration-150">
+<span class="material-symbols-outlined text-green-800 dark:text-green-400" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</div>
+</nav>
+<main>
+<!-- Hero Section -->
+<section class="relative overflow-hidden py-20 lg:py-32">
+<div class="max-w-screen-2xl mx-auto px-8 grid lg:grid-cols-2 gap-12 items-center">
+<div class="z-10 order-2 lg:order-1">
+<span class="inline-block px-4 py-1.5 mb-6 bg-tertiary-fixed text-on-tertiary-fixed rounded-full text-sm font-bold tracking-wide font-headline">
+<span class="material-symbols-outlined text-sm mr-1" style="font-variation-settings: 'FILL' 1;">auto_awesome</span>
+                        NEW CULINARY SHORTCUT
+                    </span>
+<h1 class="font-headline text-5xl lg:text-7xl font-extrabold text-on-background leading-[1.1] tracking-tighter mb-8">
+                        The Secret of <span class="text-primary italic">Freshness</span> in Minutes
+                    </h1>
+<p class="text-lg text-on-surface-variant max-w-xl mb-10 leading-relaxed">
+                        Chef-quality falafels from your own pantry. Our artisanal dry mix preserves the vibrant herb oils and authentic crunch of a Beirut street stall.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4">
+<button class="px-8 py-4 hero-gradient text-on-primary rounded-xl font-bold text-lg shadow-xl shadow-primary/20 transition-transform active:scale-95">
+                            Shop Now
+                        </button>
+<button class="px-8 py-4 bg-secondary-fixed-dim text-on-secondary-fixed rounded-xl font-bold text-lg transition-transform active:scale-95 flex items-center justify-center gap-2">
+                            View Recipes
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="relative order-1 lg:order-2">
+<div class="absolute -top-12 -right-12 w-64 h-64 bg-secondary/10 rounded-full blur-3xl"></div>
+<div class="relative rounded-3xl overflow-hidden shadow-2xl transform lg:rotate-2">
+<img alt="Crispy golden falafel platter" class="w-full h-[500px] object-cover" data-alt="Gourmet plate of golden falafels with fresh parsley" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcnqh4YpYpndc5Oq-cpGFlLxgEt5t_5rVpbMjIWQQ86debyzaGDi3-G0AU7ZVE2DRgrCAS6LnvK13QgRELDirlnVQDIUBwGpcFI7DWfhiJYDzus3Lo4ATxC7q4dIm6ARUb_ibyC_yEQcOT9JT4eATD9rr_dIkazJe1Q1FkQ1qE4oPpvU3v4icCUqFD1LCgl51TGom1WQWnHB_sFaabLq5xllqkuUT5li30gftSr-XiEaN8iLFdJc8lbwZSXdkADXJLh4wZ6SUnkCk"/>
+<div class="absolute bottom-6 left-6 right-6 p-6 bg-white/80 backdrop-blur-md rounded-2xl border border-white/20">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary flex items-center justify-center text-on-primary">
+<span class="material-symbols-outlined">timer</span>
+</div>
+<div>
+<p class="font-headline font-bold text-on-surface">5-Minute Prep</p>
+<p class="text-sm text-on-surface-variant">Just add water &amp; sizzle</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Features Section -->
+<section class="py-24 bg-surface-container-low">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="text-center mb-20">
+<h2 class="font-headline text-4xl font-extrabold tracking-tight mb-4">Gourmet Quality, Zero Effort</h2>
+<p class="text-on-surface-variant max-w-2xl mx-auto">We've spent months perfecting the alchemy of dehydrated herbs and spices to ensure your home-cooked meal rivals the best in the world.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Feature 1 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl transition-all hover:translate-y-[-4px]">
+<div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary text-3xl" style="font-variation-settings: 'FILL' 1;">eco</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-3 text-on-surface">All-Natural</h3>
+<p class="text-on-surface-variant leading-relaxed">No preservatives, no fillers. Only non-GMO chickpeas and freshly ground Mediterranean spices.</p>
+</div>
+<!-- Feature 2 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl transition-all hover:translate-y-[-4px]">
+<div class="w-14 h-14 bg-secondary/10 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary text-3xl" style="font-variation-settings: 'FILL' 1;">bolt</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-3 text-on-surface">5-Minute Prep</h3>
+<p class="text-on-surface-variant leading-relaxed">Simply mix with water and let rest while your pan heats up. Dinner solved in record time.</p>
+</div>
+<!-- Feature 3 -->
+<div class="bg-surface-container-lowest p-8 rounded-xl transition-all hover:translate-y-[-4px]">
+<div class="w-14 h-14 bg-tertiary/10 rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-tertiary text-3xl" style="font-variation-settings: 'FILL' 1;">restaurant</span>
+</div>
+<h3 class="font-headline text-xl font-bold mb-3 text-on-surface">Gourmet Taste</h3>
+<p class="text-on-surface-variant leading-relaxed">Vibrant herbs and the perfect texture. You won't believe it came from a dry mix.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Product Showcase (Bento Grid Style) -->
+<section class="py-24">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[600px]">
+<div class="md:col-span-7 bg-white rounded-xl overflow-hidden relative group">
+<img alt="Falafel bowl with vibrant veggies" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Healthy falafel salad bowl with tahini" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBNd8VnoHORlC8mDrU88Vrw4YE0c3P3jWrTjNHSFWg-RTm5qvpOJaEQbZuKGjSeLJocrLUJoP8UVB7oHs2UEhFjsDdq4THf93PSDN0JpyzPZmhZOaG8DN7XJ3_Cq6tfZ8Q_O6ZF4wVQVetU8bNc0FM2UIj03K2bRSGWdVTThDuPwKrbifmLT4bsMXCq1eGe1CzVAFyK6mUlqH3GvlBONIpU5QkyFcwIrQt1_gUkqXXv7q0RjVHS13MA2m3EnfWE87rB7InldXjEC-U"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-10">
+<div>
+<h3 class="text-white font-headline text-3xl font-bold mb-2">Modern Bowls</h3>
+<p class="text-white/80 max-w-md">Pair with pickled turnip, fresh cucumber, and a heavy drizzle of tahini for the ultimate power lunch.</p>
+</div>
+</div>
+</div>
+<div class="md:col-span-5 grid grid-rows-2 gap-6">
+<div class="bg-primary p-10 rounded-xl flex flex-col justify-center text-on-primary">
+<h3 class="font-headline text-2xl font-bold mb-4">The Mix Perfection</h3>
+<p class="opacity-90 leading-relaxed mb-6">Our powder uses a proprietary milling process that keeps chickpea fiber intact for that signature "light but hearty" bite.</p>
+<a class="text-primary-fixed font-bold flex items-center gap-2 group" href="#">
+                                Learn about the process
+                                <span class="material-symbols-outlined transition-transform group-hover:translate-x-2">arrow_right_alt</span>
+</a>
+</div>
+<div class="bg-secondary-fixed p-10 rounded-xl flex flex-col justify-center">
+<h3 class="font-headline text-2xl font-bold text-on-secondary-fixed mb-2">Sustainability First</h3>
+<p class="text-on-secondary-fixed-variant">100% compostable packaging. Because good food shouldn't cost the Earth.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Promo Banner -->
+<section class="py-12 px-8">
+<div class="max-w-screen-2xl mx-auto bg-stone-900 rounded-3xl p-8 md:p-12 relative overflow-hidden text-white text-center">
+<div class="absolute top-0 right-0 p-8 opacity-20">
+<span class="material-symbols-outlined text-9xl">shopping_bag</span>
+</div>
+<h2 class="font-headline text-3xl md:text-4xl font-black mb-4 tracking-tight">CRAVING A CRUNCH?</h2>
+<p class="text-lg text-stone-400 mb-8 font-body">Use code <span class="text-secondary-fixed-dim font-bold tracking-widest px-3 py-1 bg-stone-800 rounded-lg">FALAFEL20</span> for 20% off your first order.</p>
+<button class="bg-white text-stone-950 px-10 py-4 rounded-xl font-bold text-lg hover:bg-stone-200 transition-colors">
+                    Claim Discount
+                </button>
+</div>
+</section>
+<!-- Reviews Section -->
+<section class="py-24 bg-white">
+<div class="max-w-screen-2xl mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-6">
+<div>
+<h2 class="font-headline text-4xl font-extrabold tracking-tight mb-2">The People’s Choice</h2>
+<p class="text-on-surface-variant">Real words from real kitchens across the globe.</p>
+</div>
+<div class="flex items-center gap-2">
+<div class="flex text-secondary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<span class="font-bold text-lg">4.9/5</span>
+<span class="text-sm text-on-surface-variant">(1,200+ Reviews)</span>
+</div>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Review 1 -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/10">
+<div class="flex gap-1 text-secondary mb-4">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface italic mb-6">"As a busy parent, this is a lifesaver. It tastes exactly like the falafel my grandmother used to make from scratch, but without the hours of prep."</p>
+<div class="flex items-center gap-4">
+<img alt="Customer Sarah" class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of a smiling customer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTow4YXPeotAIa94tgOCGp2bl1KPCtFS_Qk1X0Rce3OTJy1801H7opsVYRRQ6GVSp6xmXe6UCN2Zhox_md0o1jjfUqFTFuNghVVHnhPeul0-UXAmiAdNW6btXNIbMB2fqx6_LKHctL2pYZ6y7q_LVGxbOHxzOAPLqftW8br7QDb867rvoTMgE9yVNLIuJSa5kvJRi9O0rqW8ttY-ynOeuoszFhTrGgIVyqjPKCgyWw8Po42yPAfl8O6__yxb_sQV9XPGGGH7pTAPY"/>
+<div>
+<p class="font-bold text-sm">Sarah L.</p>
+<p class="text-xs text-on-surface-variant">Verified Buyer</p>
+</div>
+</div>
+</div>
+<!-- Review 2 -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/10">
+<div class="flex gap-1 text-secondary mb-4">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface italic mb-6">"The herb profile is incredibly fresh. You can actually see the bits of parsley and cilantro in the mix. Incredible value."</p>
+<div class="flex items-center gap-4">
+<img alt="Customer Marc" class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of a satisfied customer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJ8MwhUV-7idBcQttyuz9WtUArPJGdwbfGW5fIC6ZTqvKrps0n228tZ8k7flTkb8fGx80t9nAQDX7oMaH8qF7BgxNWgkX4ylixgrX4rtdU6nxTw_pyle3FNR4YZHU6wKssoDGi3ZBPLZ4mqIkBq9FR3xzn4r0IetGxyULZenWnp2N2wxe55iPEw4V_gH0bZAsPrQViRJSVAeqWH83D-jyvSpQ985gvxQZI8QZBw2gzYIdXj2Sy2ca-HJdqbXp6iEjuLe2bton52fQ"/>
+<div>
+<p class="font-bold text-sm">Marc D.</p>
+<p class="text-xs text-on-surface-variant">Verified Buyer</p>
+</div>
+</div>
+</div>
+<!-- Review 3 -->
+<div class="bg-surface-container-low p-8 rounded-xl border border-outline-variant/10">
+<div class="flex gap-1 text-secondary mb-4">
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-sm" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="text-on-surface italic mb-6">"I'm a vegan athlete and this is my go-to protein source. Quick, delicious, and honestly addicting!"</p>
+<div class="flex items-center gap-4">
+<img alt="Customer Elena" class="w-12 h-12 rounded-full object-cover" data-alt="Portrait of a smiling healthy lifestyle customer" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAgs8pm_IZHXO7zneuvKwMeJK6UxFFAmAQXVhJGc_79K1sehH5Rw2iFOcehgyaJEtDEPO1fVfcZwIvoag0h29KzkyJBzmYrOyHTzcu4Y20AGcK3Z8PcWJakPVi7xC-LC-_p3H4LPBCOII90NHrsI6YSAOc6eLhSJhzBkIZKsVukDo-kdkf50XCrWuZfJDoBaULHPkkQcsRoBB1lGQ4hPvmcEa675VEMj3ct4GWGIZrfP5-cV_Um1IHB-0nElHWeLtlf4DveGDzrQOY"/>
+<div>
+<p class="font-bold text-sm">Elena G.</p>
+<p class="text-xs text-on-surface-variant">Verified Buyer</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full pt-20 pb-10 bg-stone-100 dark:bg-stone-950 border-t-0 tonal-shift">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 max-w-screen-2xl mx-auto font-['Be_Vietnam_Pro'] text-sm leading-relaxed">
+<div>
+<span class="text-xl font-black text-green-900 dark:text-white mb-4 block">Falafel Modern</span>
+<p class="text-stone-600 dark:text-stone-400 mb-6">Redefining traditional staples for the modern pantry. The Alchemist's Kitchen brings chef-grade ingredients to home cooks everywhere.</p>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-green-800 dark:text-green-400">language</span>
+<span class="material-symbols-outlined text-green-800 dark:text-green-400">favorite</span>
+<span class="material-symbols-outlined text-green-800 dark:text-green-400">share</span>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-green-800 dark:text-green-400 mb-6 uppercase tracking-widest text-xs">Navigation</h4>
+<ul class="space-y-4">
+<li><a class="text-stone-600 dark:text-stone-400 hover:text-amber-700 dark:hover:text-amber-500 transition-colors hover:underline decoration-amber-500 decoration-2 underline-offset-4" href="#">Shop</a></li>
+<li><a class="text-stone-600 dark:text-stone-400 hover:text-amber-700 dark:hover:text-amber-500 transition-colors hover:underline decoration-amber-500 decoration-2 underline-offset-4" href="#">Recipes</a></li>
+<li><a class="text-stone-600 dark:text-stone-400 hover:text-amber-700 dark:hover:text-amber-500 transition-colors hover:underline decoration-amber-500 decoration-2 underline-offset-4" href="#">Reviews</a></li>
+<li><a class="text-stone-600 dark:text-stone-400 hover:text-amber-700 dark:hover:text-amber-500 transition-colors hover:underline decoration-amber-500 decoration-2 underline-offset-4" href="#">Track Order</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-green-800 dark:text-green-400 mb-6 uppercase tracking-widest text-xs">Company</h4>
+<ul class="space-y-4">
+<li><a class="text-stone-600 dark:text-stone-400 hover:text-amber-700 dark:hover:text-amber-500 transition-colors hover:underline decoration-amber-500 decoration-2 underline-offset-4" href="#">About Us</a></li>
+<li><a class="text-stone-600 dark:text-stone-400 hover:text-amber-700 dark:hover:text-amber-500 transition-colors hover:underline decoration-amber-500 decoration-2 underline-offset-4" href="#">Sustainability</a></li>
+<li><a class="text-stone-600 dark:text-stone-400 hover:text-amber-700 dark:hover:text-amber-500 transition-colors hover:underline decoration-amber-500 decoration-2 underline-offset-4" href="#">Wholesale</a></li>
+<li><a class="text-stone-600 dark:text-stone-400 hover:text-amber-700 dark:hover:text-amber-500 transition-colors hover:underline decoration-amber-500 decoration-2 underline-offset-4" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-green-800 dark:text-green-400 mb-6 uppercase tracking-widest text-xs">Stay Inspired</h4>
+<p class="text-stone-600 dark:text-stone-400 mb-4">Join our culinary inner circle for recipe drops and early access.</p>
+<form class="flex gap-2">
+<input class="flex-1 bg-white dark:bg-stone-900 rounded-lg px-4 py-2 border-0 focus:ring-2 focus:ring-green-500 text-sm" placeholder="Your email" type="email"/>
+<button class="bg-primary text-on-primary px-4 py-2 rounded-lg font-bold transition-transform active:scale-95">Join</button>
+</form>
+</div>
+</div>
+<div class="max-w-screen-2xl mx-auto px-8 mt-20 pt-8 border-t border-stone-200 dark:border-stone-800 text-center md:text-left">
+<p class="text-stone-500 dark:text-stone-400 text-xs">© 2024 Falafel Modern. The Alchemist's Kitchen.</p>
+</div>
+</footer>
+</body></html>
